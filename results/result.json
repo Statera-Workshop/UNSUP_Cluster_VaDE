@@ -1,0 +1,17 @@
+{
+ "name": "ua_vade",
+ "group": "UNSUP_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "no loss decrease",
+ "metric": "NMI",
+ "value": 0.5962,
+ "chance": 0.0267,
+ "first10_loss": 56.46143,
+ "last10_loss": 52.34839,
+ "gpu_h": 0.003,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 08:32",
+ "notes": "ACC 0.459, 36 clusters used, test 6699 crops, pretrain 3000 + 3000 steps; seed 777"
+}
