@@ -21,6 +21,7 @@
 - NMI: **0.5962** (reference: 0.0267)
 - Training loss, first 10 % -> last 10 % of steps: 56.46143 -> 52.34839
 - Re-check with 3x training steps: **pass** - NMI = 0.605 (reference 0.0265)
+- Re-check with 10x training steps: **fail** - NMI = 0.6075 (reference 0.0271)
 - Our setup is a small, simplified benchmark with a fixed budget and no tuning (see the docstring of the
   script in `code/`), so the cause may be our simplification rather than the method.
 
